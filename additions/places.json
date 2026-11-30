@@ -1,0 +1,138 @@
+[
+  {
+    "id": "exuma-cays-bahamas",
+    "name": "Exuma Cays, Bahamas",
+    "group": "North America",
+    "note": "Tidal water threads through narrow gaps in the cays and fans over the shallow bank.",
+    "photos": [
+      {
+        "img": "full/exuma-cays-bahamas.webp",
+        "title": "Tidal channels between the Exuma Cays",
+        "page": "https://science.nasa.gov/earth/earth-observatory/great-exuma-island-bahamas-86651/",
+        "credit": "NASA Johnson Space Center, Expedition 44 crew (ISS044-E-18893)",
+        "original": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/86000/86651/iss044e018893_lrg.jpg",
+        "usage": "NASA Earth Science imagery, available for republication with credit",
+        "usage_url": "https://science.nasa.gov/earth/faq/"
+      }
+    ]
+  },
+  {
+    "id": "betsiboka-delta-madagascar",
+    "name": "Betsiboka Delta, Madagascar",
+    "group": "Africa",
+    "note": "Iron-rich sediment stains the river red as its channels wind around green islands.",
+    "photos": [
+      {
+        "img": "full/betsiboka-delta-madagascar.webp",
+        "title": "Iron-red channels of the Betsiboka Delta",
+        "page": "https://science.nasa.gov/earth/earth-observatory/a-close-up-view-of-the-betsiboka-144200/",
+        "credit": "NASA Johnson Space Center, Expedition 56 crew (ISS056-E-62768)",
+        "original": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144200/iss056e062768_lrg.jpg",
+        "usage": "NASA Earth Science imagery, available for republication with credit",
+        "usage_url": "https://science.nasa.gov/earth/faq/"
+      }
+    ]
+  },
+  {
+    "id": "sundarbans-bangladesh",
+    "name": "Sundarbans, Bangladesh",
+    "group": "Asia",
+    "note": "Tidal channels divide the mangrove canopy into islands at the edge of the Bay of Bengal.",
+    "photos": [
+      {
+        "img": "full/sundarbans-bangladesh.webp",
+        "title": "Mangrove islands in the Sundarbans",
+        "page": "https://science.nasa.gov/earth/earth-observatory/sundarbans-bangladesh-7028/",
+        "credit": "Jesse Allen, NASA Earth Observatory, using data from the University of Maryland Global Land Cover Facility",
+        "original": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/7000/7028/sundarban_l7_2000331_lrg.jpg",
+        "usage": "NASA Earth Science imagery, available for republication with credit",
+        "usage_url": "https://science.nasa.gov/earth/faq/"
+      }
+    ]
+  },
+  {
+    "id": "upsala-glacier-argentina",
+    "name": "Upsala Glacier, Argentina",
+    "group": "South America",
+    "note": "Dark ribbons of rock debris ride the ice down to Lago Argentino, where icebergs break free.",
+    "photos": [
+      {
+        "img": "full/upsala-glacier-argentina.webp",
+        "title": "Upsala Glacier entering Lago Argentino",
+        "page": "https://science.nasa.gov/earth/earth-observatory/upsala-glacier-argentina-41251/",
+        "credit": "NASA Johnson Space Center, Expedition 21 crew (ISS021-E-15243)",
+        "original": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/41000/41251/ISS021-E-015243_lrg.jpg",
+        "usage": "NASA Earth Science imagery, available for republication with credit",
+        "usage_url": "https://science.nasa.gov/earth/faq/"
+      }
+    ]
+  },
+  {
+    "id": "santorini-caldera-greece",
+    "name": "Santorini Caldera, Greece",
+    "group": "Europe",
+    "note": "Whitewashed towns follow the rim of a flooded volcano above the dark lava of Nea Kameni.",
+    "photos": [
+      {
+        "img": "full/santorini-caldera-greece.webp",
+        "title": "Santorini and its flooded caldera",
+        "page": "https://science.nasa.gov/earth/earth-observatory/santorini-greece-88926/",
+        "credit": "NASA Johnson Space Center, Expedition 48 crew (ISS048-E-72284)",
+        "original": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/88000/88926/iss048e072284_lrg.jpg",
+        "usage": "NASA Earth Science imagery, available for republication with credit",
+        "usage_url": "https://science.nasa.gov/earth/faq/"
+      }
+    ]
+  },
+  {
+    "id": "lake-hazlett-australia",
+    "name": "Lake Hazlett and Lake Willis, Australia",
+    "group": "Oceania",
+    "note": "Floodwater leaves a bright mineral crust between the red dunes as the salt lakes dry.",
+    "photos": [
+      {
+        "img": "full/lake-hazlett-australia.webp",
+        "title": "Salt lakes in the Great Sandy Desert",
+        "page": "https://science.nasa.gov/earth/earth-observatory/lake-hazlett-and-lake-willis-91189/",
+        "credit": "NASA Johnson Space Center, Expedition 52 crew (ISS052-E-20826)",
+        "original": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/91000/91189/ISS052-E-20826_lrg.jpg",
+        "usage": "NASA Earth Science imagery, available for republication with credit",
+        "usage_url": "https://science.nasa.gov/earth/faq/"
+      }
+    ]
+  },
+  {
+    "id": "taranaki-maunga-new-zealand",
+    "name": "Taranaki Maunga, New Zealand",
+    "group": "Oceania",
+    "note": "The forest around the volcanic cone ends in a near-perfect circle against the surrounding pasture.",
+    "photos": [
+      {
+        "img": "full/taranaki-maunga-new-zealand.webp",
+        "title": "Taranaki Maunga and its ring of forest",
+        "page": "https://science.nasa.gov/earth/earth-observatory/mount-taranakis-ring-of-forest-153342/",
+        "credit": "Wanmei Liang, NASA Earth Observatory, using U.S. Geological Survey Landsat data",
+        "original": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/153000/153342/mttaranaki_oli_20230610_lrg.jpg",
+        "usage": "NASA Earth Science imagery, available for republication with credit",
+        "usage_url": "https://science.nasa.gov/earth/faq/"
+      }
+    ]
+  },
+  {
+    "id": "manicouagan-reservoir-canada",
+    "name": "Manicouagan Reservoir, Canada",
+    "group": "North America",
+    "note": "A ring of water traces the ancient impact crater around René-Levasseur Island.",
+    "photos": [
+      {
+        "img": "full/manicouagan-reservoir-canada.webp",
+        "title": "The frozen ring of Manicouagan Reservoir",
+        "page": "https://science.nasa.gov/earth/earth-observatory/a-modern-lake-in-an-ancient-crater-149414/",
+        "credit": "Lauren Dauphin, NASA Earth Observatory, using NASA EOSDIS LANCE and GIBS/Worldview MODIS data",
+        "original": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/149000/149414/lakemanicouagan_tmo_202220_lrg.jpg",
+        "usage": "NASA Earth Science imagery, available for republication with credit",
+        "usage_url": "https://science.nasa.gov/earth/faq/"
+      }
+    ]
+  }
+]

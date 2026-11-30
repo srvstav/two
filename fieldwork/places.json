@@ -1,0 +1,115 @@
+[
+  {
+    "id": "quiraing-skye-scotland",
+    "name": "The Quiraing, Scotland",
+    "group": "Europe",
+    "note": "On Skye, a narrow path follows the fold where green slopes give way to bare rock.",
+    "photos": [
+      {
+        "img": "full/quiraing-skye-scotland.webp",
+        "title": "View towards the Quiraing",
+        "page": "https://commons.wikimedia.org/wiki/File:View_towards_the_Quiraing.jpg",
+        "credit": "Thomas Fuhrmann",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "Resized and converted to WebP. Gallery thumbnails are displayed cropped.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/View_towards_the_Quiraing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "photographerPage": "https://www.snowmanstudios.de/"
+      }
+    ]
+  },
+  {
+    "id": "socotra-yemen",
+    "name": "Socotra, Yemen",
+    "group": "Asia",
+    "note": "Dragon’s blood trees spread their umbrella-shaped crowns across the island’s rocky interior.",
+    "photos": [
+      {
+        "img": "full/socotra-yemen-tree.webp",
+        "title": "Dragon’s Blood Tree, Socotra Island",
+        "page": "https://commons.wikimedia.org/wiki/File:Dragon%27s_Blood_Tree,_Socotra_Island_(13510116894).jpg",
+        "credit": "Rod Waddington",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "changes": "Resized and converted to WebP. Gallery thumbnails are displayed cropped.",
+        "photographerPage": "https://www.flickr.com/photos/rod_waddington/13510116894/",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Dragon%27s_Blood_Tree%2C_Socotra_Island_%2813510116894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      },
+      {
+        "img": "full/socotra-yemen.webp",
+        "title": "Dragon’s Blood Trees",
+        "page": "https://commons.wikimedia.org/wiki/File:Dragon%27s_Blood_Trees_(30428033764).jpg",
+        "credit": "Rod Waddington",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "changes": "Resized and converted to WebP. Gallery thumbnails are displayed cropped.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Dragon%27s_Blood_Trees_%2830428033764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "photographerPage": "https://www.flickr.com/photos/rod_waddington/30428033764/"
+      }
+    ]
+  },
+  {
+    "id": "plitvice-lakes-croatia",
+    "name": "Plitvice Lakes, Croatia",
+    "group": "Europe",
+    "note": "Water slips over limestone steps into a chain of forest lakes.",
+    "photos": [
+      {
+        "img": "full/plitvice-lakes-croatia-falls.webp",
+        "title": "Laghi Plitvice",
+        "page": "https://commons.wikimedia.org/wiki/File:Laghi_plitvice.jpg",
+        "credit": "66colpi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "Resized and converted to WebP. Gallery thumbnails are displayed cropped.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Laghi_plitvice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      },
+      {
+        "img": "full/plitvice-lakes-croatia.webp",
+        "title": "Fotografije Plitvičkih jezera",
+        "page": "https://commons.wikimedia.org/wiki/File:Fotografije_Plitvi%C4%8Dkih_jezera.jpg",
+        "credit": "Emilija Borcic",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "Resized and converted to WebP. Gallery thumbnails are displayed cropped.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/1/13/Fotografije_Plitvi%C4%8Dkih_jezera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      }
+    ]
+  },
+  {
+    "id": "huangshan-china",
+    "name": "Huangshan, China",
+    "group": "Asia",
+    "note": "Granite spires and wind-shaped pines rise through the clouds in Anhui.",
+    "photos": [
+      {
+        "img": "full/huangshan-china.webp",
+        "title": "Anhui Huangshan",
+        "page": "https://commons.wikimedia.org/wiki/File:Anhui_Huangshan.jpg",
+        "credit": "Miaulian",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "changes": "Resized and converted to WebP. Gallery thumbnails are displayed cropped.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/2/28/Anhui_Huangshan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      }
+    ]
+  },
+  {
+    "id": "mount-lu-china",
+    "name": "Mount Lu, China",
+    "group": "Asia",
+    "note": "Fog wraps around the pines on the steep ridges of Jiangxi.",
+    "photos": [
+      {
+        "img": "full/mount-lu-china.webp",
+        "title": "Mount Lushan — fog",
+        "page": "https://commons.wikimedia.org/wiki/File:Mount_Lushan_-_fog.JPG",
+        "credit": "pfctdayelise",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+        "changes": "Resized and converted to WebP. Gallery thumbnails are displayed cropped.",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/1/14/Mount_Lushan_-_fog.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      }
+    ]
+  }
+]

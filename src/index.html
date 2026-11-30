@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e8f6fc"><meta name="description" content="Explore Earth in photographs. Wander through extraordinary places and keep the ones you love.">
+<title>Earth — a photographic atlas</title>
+<link rel="icon" href="earth.svg" type="image/svg+xml">
+<link rel="preload" as="image" type="image/avif" media="(max-width:700px)" href="featured/len-is-maranhenses-brazil-800.avif" fetchpriority="high"><link rel="preload" as="image" type="image/avif" media="(min-width:701px)" href="featured/len-is-maranhenses-brazil-1600.avif" fetchpriority="high">
+<link rel="preload" as="font" href="fonts/basteleur-moonlight.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="earth.css">
+<script defer src="catalog.js"></script><script defer src="earth.js"></script><script defer src="glass.js"></script>
+</head>
+<body>
+<a class="skip" href="#atlas">Skip to places</a>
+<header class="mast">
+<a href="./" class="brand" aria-label="Earth home"><img src="earth.svg" alt="" width="38" height="38">Earth</a>
+<nav aria-label="Collection"><a href="#atlas" id="browse" aria-current="page">Atlas</a><a href="#saved" id="savedLink"><i data-icon="bookmark"></i>Saved<span id="savedCount"></span></a></nav>
+<button id="surprise" class="surprise"><i data-icon="shuffle"></i>Surprise me</button>
+</header>
+<main>
+<section class="feature" aria-label="Featured places" id="feature">
+<picture id="scene"><source type="image/avif" media="(max-width:700px)" srcset="featured/len-is-maranhenses-brazil-800.avif"><source type="image/avif" srcset="featured/len-is-maranhenses-brazil-1600.avif"><source media="(max-width:700px)" srcset="featured/len-is-maranhenses-brazil-800.webp"><img id="sceneImage" width="960" height="668" fetchpriority="high" alt="Sunset over the pale dunes and freshwater lagoons of Lençóis Maranhenses" src="featured/len-is-maranhenses-brazil-1600.webp"></picture>
+<div class="feature-bottom">
+<div class="feature-caption" aria-live="polite"><div class="location"><i data-icon="pin"></i><span id="featureLocation">Brazil</span></div>
+<h1><a id="featureOpen" href="#place/len-is-maranhenses-brazil">Lençóis Maranhenses</a></h1>
+<a id="featureExplore" class="explore" href="#place/len-is-maranhenses-brazil">Explore place<i data-icon="arrow-up-right"></i></a></div>
+<div class="reel-wrap"><div id="reelPhotos" aria-label="Choose a featured place" hidden></div><div class="reel" aria-label="Featured place controls"><button id="featurePrev" aria-label="Previous featured place"><i data-icon="left"></i></button><button id="reelToggle" aria-label="Choose a featured place" aria-expanded="false" aria-controls="reelPhotos"><span id="reelCount">01 / 08</span><i data-icon="down"></i></button><button id="featureNext" aria-label="Next featured place"><i data-icon="right"></i></button></div></div>
+</div>
+</section>
+<section class="atlas" id="atlas" aria-labelledby="sectionTitle">
+<div class="tools"><div class="section-name"><h2 id="sectionTitle">The atlas</h2><span class="count" id="count" aria-live="polite">{{count}} places</span></div>
+<div class="filters"><label class="search"><i data-icon="search"></i><input id="query" name="search" type="search" placeholder="Find a place…" aria-label="Find a place"></label>
+<label class="regions"><i data-icon="globe"></i><select id="region" aria-label="Collection"><option value="">All collections</option></select><i data-icon="down"></i></label></div></div>
+<div class="palette" role="group" aria-label="Explore places by colour"><span>Follow a colour</span><div id="swatches"></div><span id="shadeName" aria-live="polite"></span></div>
+<div class="wall" id="wall"></div><div id="empty" hidden><p id="emptyText"></p><button id="reset" class="plain"></button></div>
+<div id="sentinel" aria-hidden="true"></div><button id="more" class="plain" hidden>More places<i data-icon="down"></i></button><noscript><p>Enable JavaScript to browse all places, or open the <a href="credits.html">photograph index</a>.</p></noscript>
+</section></main>
+<footer><a class="small-brand" href="./">Earth</a><a id="credits" href="credits.html">Photograph credits<i data-icon="arrow-up-right"></i></a></footer>
+<dialog id="viewer" aria-labelledby="placeName">
+<div class="viewer-head"><span id="viewRegion"></span><div><button id="share" aria-label="Share place"><i data-icon="share"></i></button><button id="immerse" aria-label="Expand photograph" aria-pressed="false"><i data-icon="expand"></i></button><button id="save" aria-pressed="false"><i data-icon="bookmark"></i><span>Save</span></button><button id="close" aria-label="Close place"><i data-icon="close"></i></button></div></div>
+<div class="stage" id="stage"><img id="full" alt=""><span id="loadingPhoto" role="status" hidden>Loading photograph…</span><div id="photoError" hidden><p>This photograph couldn’t load.</p><button class="plain" id="tryPhoto">Try again</button></div></div>
+<div class="detail"><div><div class="location"><i data-icon="pin"></i><span id="placeArea"></span></div><h2 id="placeName"></h2><p id="note"></p><div class="byline"><a id="source" target="_blank" rel="noreferrer" hidden>Source<i data-icon="arrow-up-right"></i></a><a id="photoCredit" target="_blank" rel="noreferrer" hidden></a></div></div>
+<div class="detail-controls"><div id="views" aria-label="Photographs"></div><div class="sequence"><button id="prev" aria-label="Previous place"><i data-icon="left"></i></button><span id="placePosition"></span><button id="next" aria-label="Next place"><i data-icon="right"></i></button></div></div></div>
+</dialog><div class="sr" id="announce" role="status"></div>
+</body></html>

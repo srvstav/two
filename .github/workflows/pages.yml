@@ -16,20 +16,19 @@ jobs:
       url: ${{ steps.release.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           repository: srvstav/atlas
-          ref: private-dist
+          ref: 95c76ab31574caeb335a723dfe72a69b501e230a
+          path: upstream
           persist-credentials: false
-      - run: test -s site/index.html && test -s site/places.json && test "$(find site/photos -name '*-320.webp' | wc -l)" -eq 256
+      - run: python3 build.py upstream/site
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: dist
       - id: release
         uses: actions/deploy-pages@v4
-      - name: Verify public gallery
+      - name: Verify published atlas
         run: |
-          curl -fsSL --retry 8 --retry-all-errors --retry-delay 5 https://srvstav.github.io/two/ -o /tmp/gallery.html
-          grep -q '#f3efe6' /tmp/gallery.html
-          photo=$(find site/photos -name '*-320.webp' -printf '%f\n' | sort | head -1)
-          curl -fsSL "https://srvstav.github.io/two/photos/$photo" -o /tmp/check.webp
-          cmp "site/photos/$photo" /tmp/check.webp
+          curl -fsSL --retry 8 --retry-all-errors --retry-delay 4 "https://srvstav.github.io/two/?build=${GITHUB_SHA}" -o /tmp/published
+          cmp dist/index.html /tmp/published
