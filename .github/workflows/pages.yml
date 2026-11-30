@@ -1,0 +1,35 @@
+name: Publish two
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: pages
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.release.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: srvstav/atlas
+          ref: private-dist
+          persist-credentials: false
+      - run: test -s site/index.html && test -s site/places.json && test "$(find site/photos -name '*-320.webp' | wc -l)" -eq 256
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: release
+        uses: actions/deploy-pages@v4
+      - name: Verify public gallery
+        run: |
+          curl -fsSL --retry 8 --retry-all-errors --retry-delay 5 https://srvstav.github.io/two/ -o /tmp/gallery.html
+          grep -q '#f3efe6' /tmp/gallery.html
+          photo=$(find site/photos -name '*-320.webp' -printf '%f\n' | sort | head -1)
+          curl -fsSL "https://srvstav.github.io/two/photos/$photo" -o /tmp/check.webp
+          cmp "site/photos/$photo" /tmp/check.webp
